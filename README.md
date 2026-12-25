@@ -6,11 +6,11 @@ Welcome! This folder contains plans and documentation for the **Block Drop** pro
 
 | File | Purpose |
 |------|---------|
-| [ARCHITECTURE.md](./ARCHITECTURE.md) | Project structure, layers, import rules, data flow |
-| [GAME_DESIGN.md](./GAME_DESIGN.md) | Internal mechanics: SRS, 7-bag, lock delay, gravity, scoring, modes |
-| [DESIGN_SYSTEM.md](./DESIGN_SYSTEM.md) | Design Tokens, colors, typography, spacing, motion, RTL, Dark-only |
-| [ROADMAP.md](./ROADMAP.md) | Technical phases + completion gates |
-| [DECISIONS.md](./DECISIONS.md) | Architecture Decision Records (ADR) with rationale and alternatives |
+| [ARCHITECTURE.md](./docs/ARCHITECTURE.md) | Project structure, layers, import rules, data flow |
+| [GAME_DESIGN.md](./docs/GAME_DESIGN.md) | Internal mechanics: SRS, 7-bag, lock delay, gravity, scoring, modes |
+| [DESIGN_SYSTEM.md](./docs/DESIGN_SYSTEM.md) | Design Tokens, colors, typography, spacing, motion, RTL, Dark-only |
+| [ROADMAP.md](./docs/ROADMAP.md) | Technical phases + completion gates |
+| [DECISIONS.md](./docs/DECISIONS.md) | Architecture Decision Records (ADR) with rationale and alternatives |
 
 ## 🚀 Quick Start for Developers
 
