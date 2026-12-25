@@ -15,7 +15,8 @@ Welcome! This folder contains plans and documentation for the **Block Drop** pro
 ## 🚀 Quick Start for Developers
 
 ```bash
-cd C:\Users\Billel\Desktop\block-drop
+git clone https://github.com/billelaggab/block-drop.git
+cd block-drop
 flutter pub get
 flutter analyze    # Should return clean
 flutter test       # All tests green before proceeding
