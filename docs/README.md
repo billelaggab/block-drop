@@ -1,0 +1,31 @@
+# 📚 Block Drop v2 Documentation
+
+Welcome! This folder contains plans and documentation for the **Block Drop** project (Tetris-style puzzle game).
+
+## 📐 Document Index
+
+| File | Purpose |
+|------|---------|
+| [ARCHITECTURE.md](./ARCHITECTURE.md) | Project structure, layers, import rules, data flow |
+| [GAME_DESIGN.md](./GAME_DESIGN.md) | Internal mechanics: SRS, 7-bag, lock delay, gravity, scoring, modes |
+| [DESIGN_SYSTEM.md](./DESIGN_SYSTEM.md) | Design Tokens, colors, typography, spacing, motion, RTL, Dark-only |
+| [ROADMAP.md](./ROADMAP.md) | Technical phases + completion gates |
+| [DECISIONS.md](./DECISIONS.md) | Architecture Decision Records (ADR) with rationale and alternatives |
+
+## 🚀 Quick Start for Developers
+
+```bash
+cd C:\Users\Billel\Desktop\block-drop-v2
+flutter pub get
+flutter analyze    # Should return clean
+flutter test       # All tests green before proceeding
+flutter run        # On Android or iOS
+```
+
+## 📱 Target
+
+The project targets **Android and iOS only**; no web or desktop. All assets are in `assets/`, and platform builds are reasonable.
+
+---
+
+*This documentation was created as a baseline for the rebuild from scratch.*
