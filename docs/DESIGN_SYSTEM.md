@@ -1,4 +1,4 @@
-# 🎨 Design System — Block Drop v2
+# 🎨 Design System — Block Drop
 
 ## 1) Design Overview
 

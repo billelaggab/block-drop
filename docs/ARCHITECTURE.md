@@ -1,4 +1,4 @@
-# 📐 Project Architecture — Block Drop v2
+# 📐 Project Architecture — Block Drop
 
 ## 1) Core Principle
 

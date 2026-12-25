@@ -1,4 +1,4 @@
-# 📚 Block Drop v2 Documentation
+# 📚 Block Drop Documentation
 
 Welcome! This folder contains plans and documentation for the **Block Drop** project (Tetris-style puzzle game).
 

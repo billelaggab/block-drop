@@ -1,4 +1,4 @@
-# 🗒️ Design Decisions (ADRs) — Block Drop v2
+# 🗒️ Design Decisions (ADRs) — Block Drop
 
 ## ADR-001: Go Dark-Only
 

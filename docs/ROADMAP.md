@@ -1,4 +1,4 @@
-# 📅 Technical Roadmap — Block Drop v2
+# 📅 Technical Roadmap — Block Drop
 
 ## Phase 0 — Foundation (4 Days)
 - [ ] Fix `pubspec.yaml` + `analysis_options.yaml`

@@ -1,4 +1,4 @@
-# 🎮 Game Design — Block Drop v2
+# 🎮 Game Design — Block Drop
 
 ## 1) Grid
 
