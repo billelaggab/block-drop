@@ -1,17 +1,31 @@
-# block_drop
+# 📚 Block Drop v2 Documentation
 
-A new Flutter project.
+Welcome! This folder contains plans and documentation for the **Block Drop** project (Tetris-style puzzle game).
 
-## Getting Started
+## 📐 Document Index
 
-This project is a starting point for a Flutter application.
+| File | Purpose |
+|------|---------|
+| [ARCHITECTURE.md](./ARCHITECTURE.md) | Project structure, layers, import rules, data flow |
+| [GAME_DESIGN.md](./GAME_DESIGN.md) | Internal mechanics: SRS, 7-bag, lock delay, gravity, scoring, modes |
+| [DESIGN_SYSTEM.md](./DESIGN_SYSTEM.md) | Design Tokens, colors, typography, spacing, motion, RTL, Dark-only |
+| [ROADMAP.md](./ROADMAP.md) | Technical phases + completion gates |
+| [DECISIONS.md](./DECISIONS.md) | Architecture Decision Records (ADR) with rationale and alternatives |
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Quick Start for Developers
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```bash
+cd C:\Users\Billel\Desktop\block-drop-v2
+flutter pub get
+flutter analyze    # Should return clean
+flutter test       # All tests green before proceeding
+flutter run        # On Android or iOS
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📱 Target
+
+The project targets **Android and iOS only**; no web or desktop. All assets are in `assets/`, and platform builds are reasonable.
+
+---
+
+*This documentation was created as a baseline for the rebuild from scratch.*
